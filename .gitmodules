@@ -1,0 +1,3 @@
+[submodule "iwp"]
+	path = iwp
+	url = https://github.com/eXLuckiEr/InstrumentWorkbench.git
